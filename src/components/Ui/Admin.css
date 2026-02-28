@@ -1,0 +1,71 @@
+.admin-page {
+  position: relative;
+  min-height: 100vh;
+  color: #e8eeff;
+}
+
+.admin-content {
+  position: relative;
+  z-index: 1;
+}
+
+.admin-page .text-muted {
+  color: #9eb0d8 !important;
+}
+
+.admin-card {
+  border: 1px solid rgba(164, 188, 255, 0.22);
+  background: rgba(13, 18, 29, 0.88);
+  color: #e8eeff;
+  backdrop-filter: blur(8px);
+}
+
+.admin-card .card-title {
+  color: #e8eeff;
+}
+
+.admin-tab-btn {
+  border: 1px solid rgba(164, 188, 255, 0.3);
+  color: #b9c9f1;
+  background: rgba(13, 18, 29, 0.65);
+}
+
+.admin-tab-btn:hover {
+  border-color: #8faeff;
+  color: #edf2ff;
+}
+
+.admin-tab-btn.active {
+  border-color: #79a6ff;
+  background: linear-gradient(135deg, #2c3f7f, #365bcb);
+  color: #f5f8ff;
+}
+
+.admin-logout-btn {
+  border: 1px solid rgba(255, 130, 130, 0.6);
+  color: #ff9f9f;
+  background: rgba(58, 13, 13, 0.45);
+}
+
+.admin-logout-btn:hover {
+  color: #ffd4d4;
+  border-color: rgba(255, 169, 169, 0.9);
+  background: rgba(98, 22, 22, 0.6);
+}
+
+.admin-table {
+  --bs-table-bg: transparent;
+  --bs-table-color: #e2ebff;
+  --bs-table-border-color: rgba(164, 188, 255, 0.18);
+  color: #e2ebff;
+}
+
+.admin-table > thead > tr > th {
+  color: #a7bbe7;
+  font-weight: 600;
+  border-bottom-width: 1px;
+}
+
+.admin-table > tbody > tr:hover > * {
+  background: rgba(125, 163, 255, 0.08);
+}

@@ -1,0 +1,53 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.login-page .container {
+  width: 100%;
+}
+
+.login-card {
+  border: 1px solid rgba(164, 188, 255, 0.22);
+  background: rgba(13, 18, 29, 0.85);
+  color: #e8eeff;
+  backdrop-filter: blur(8px);
+}
+
+.login-card .text-muted {
+  color: #9eb0d8 !important;
+}
+
+.login-input {
+  background: rgba(7, 11, 20, 0.7);
+  border-color: rgba(164, 188, 255, 0.35);
+  color: #e8eeff;
+}
+
+.login-input::placeholder {
+  color: rgba(186, 202, 235, 0.85);
+}
+
+.login-input:focus {
+  background: rgba(9, 14, 24, 0.92);
+  border-color: #84a8ff;
+  color: #f4f7ff;
+  box-shadow: 0 0 0 0.2rem rgba(122, 163, 255, 0.25);
+}
+
+.login-submit-btn {
+  border: 1px solid #79a6ff;
+  background: linear-gradient(135deg, #2c3f7f, #365bcb);
+  color: #f5f8ff;
+}
+
+.login-submit-btn:hover,
+.login-submit-btn:focus {
+  color: #ffffff;
+  filter: brightness(1.06);
+}
+
+.login-submit-btn:disabled {
+  opacity: 0.65;
+}
